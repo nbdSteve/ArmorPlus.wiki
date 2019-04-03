@@ -1,10 +1,10 @@
 # Contents
-* [Home](https://github.com/nbdSteve/Carmor/wiki)
+* **[Home](https://github.com/nbdSteve/Carmor/wiki)**
 
-## Setup
-* [Installation Guide](https://github.com/nbdSteve/Carmor/wiki/Installation-Guide)
-* [Command Usage](https://github.com/nbdSteve/Carmor/wiki/Command-Usage)
-* [Configuration](https://github.com/nbdSteve/Carmor/wiki/Configuration)
+**Setup**
+* **[Installation Guide](https://github.com/nbdSteve/Carmor/wiki/Installation-Guide)**
+* **[Command Usage](https://github.com/nbdSteve/Carmor/wiki/Command-Usage)**
+* **[Configuration](https://github.com/nbdSteve/Carmor/wiki/Configuration)**
 
-## Support
-* [Discord](https://discord.gg/j6Yj5B8)
+**Support**
+* **[Discord](https://discord.gg/j6Yj5B8)**
