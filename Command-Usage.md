@@ -4,7 +4,9 @@ The base commands for carmor are: `/ca`, and `/carmor`.
 
 ### Base / Gui Command
 `**/ca**`, `**/ca**`
+
 Permission: carmor.gui
+
 Will open the Carmor gui for the player who issued the command. From this Gui they will be able to buy the armor pieces.
 
 ---
