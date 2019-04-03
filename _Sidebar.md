@@ -1,5 +1,5 @@
 # Contents
-* **[Home](https://github.com/nbdSteve/Carmor/wiki)**
+* **[Carmor](https://github.com/nbdSteve/Carmor/wiki)**
 
 ## **Setup**
 * **[Installation Guide](https://github.com/nbdSteve/Carmor/wiki/Installation-Guide)**
