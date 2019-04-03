@@ -8,4 +8,4 @@
 6. Reference the [Configuration] section of the wiki to aid with plugin customization.
 7. Reference the [Commands & Permissions] section of the wiki to organise ranks for your players.
 
-### Problems? Join the support [discord](https://discord.gg/j6Yj5B8)
+### Problems? Join the support [discord](https://discord.gg/j6Yj5B8).
