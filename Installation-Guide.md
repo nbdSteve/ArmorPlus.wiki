@@ -1,4 +1,4 @@
-### Installing Carmor is easy, follow these steps and you will have the plugin up and running.
+#### Installing Carmor is easy, follow these steps and you will have the plugin up and running.
 
 1. Download the plugin from the [plugin page](https://www.spigotmc.org/resources/carmor-cosmic-armor-yijiki-potion-effect-special-attacks.56616/).
 2. Download [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) and [Vault](https://www.spigotmc.org/resources/vault.34315/) if you would like to use the economy features of the plugin. This involves purchasing armor pieces from the Gui.
@@ -6,6 +6,6 @@
 4. Add the `Carmor.jar` file to the plugins folder of your server.
 5. Start your server and let Carmor generate the files required to run the plugin.
 6. Reference the [Configuration] section of the wiki to aid with plugin customization.
-7. Reference the [Commands & Permissions] section of the wiki to organise ranks for your players.
+7. Reference the [Command Usage] section of the wiki to organise ranks for your players.
 
-### Problems? Join the support [discord](https://discord.gg/j6Yj5B8).
+#### Problems? Join the support [discord](https://discord.gg/j6Yj5B8).
