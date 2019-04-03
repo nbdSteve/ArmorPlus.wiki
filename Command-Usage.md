@@ -33,7 +33,7 @@ Will reload all of the configuration files for the plugin.
 **`/ca g`**, **`/ca give`**<br>
 **Permission**: carmor.give<br>
 This command is used to give a player a piece of armor without having to open the gui.<br>
-**Arguments**:
+**Arguments**:<br>
 **`/ca g <player> <set number> <armor piece> <amount>`**
 * `<player>`: String, the player who will receive this piece of armor
 * `<set number>`: Integer, the number of the armor set in the armor.yml file. E.g. 1 will refer to the armor-set-1 configuration from the armor.yml
