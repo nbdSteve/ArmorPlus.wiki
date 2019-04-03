@@ -3,7 +3,7 @@ The base commands for carmor are: `/ca`, and `/carmor`.
 ---
 
 ### Base / Gui Command
-`**/ca**`, `**/ca**`
+`**/ca**`, **`/ca`**
 
 Permission: carmor.gui
 
