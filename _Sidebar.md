@@ -3,7 +3,7 @@
 
 ## **Setup**
 * **[Installation Guide](https://github.com/nbdSteve/Carmor/wiki/Installation-Guide)**
-* **[Command Usage](https://github.com/nbdSteve/Carmor/wiki/Command-Usage)**
+* **[Command Usage](https://github.com/nbdSteve/Carmor/wiki/Command-Usage)**<br>
 ⋅⋅* [Wear Permission](https://github.com/nbdSteve/Carmor/wiki/Wear-Permission)
 * **[Configuration](https://github.com/nbdSteve/Carmor/wiki/Configuration)**
 
