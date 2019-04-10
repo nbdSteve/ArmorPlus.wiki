@@ -1,4 +1,4 @@
-The base commands for carmor are: `/ca`, and `/carmor`. 
+The base commands for Carmor are: `/ca`, and `/carmor`. 
 
 ---
 ### Base / Gui Command
