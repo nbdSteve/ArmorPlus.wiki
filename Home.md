@@ -5,6 +5,6 @@ Thank you for using Carmor! Please refer to the tabs in the wiki to better your 
 
 * [Installation Guide](https://github.com/nbdSteve/Carmor/wiki/Installation-Guide)
 * [Command Usage](https://github.com/nbdSteve/Carmor/wiki/Command-Usage)
-* [Configuration](https://github.com/nbdSteve/Carmor/wiki/Configuration)
+* [Configuration](https://github.com/nbdSteve/Carmor/wiki/Configuration) *(in progress)*
 
 ---
