@@ -10,14 +10,21 @@ Armor+ configurable files that will alter how the plugin appears in-game to play
 * **[assests/blocked.yml]**
 * **[sets/alchemist.yml]**
 * **[sets/alchemist.yml]**
-* **[sets/alchemist.yml]**
-* **[sets/alchemist.yml]**
-
+* **[sets/developer.yml]**
+* **[sets/feast.yml]**
+* **[sets/feather.yml]**
+* **[sets/phantom.yml]**
+* **[sets/ranger.yml]**
+* **[sets/shift.yml]**
+* **[sets/traveller.yml]**
+* **[sets/yeti.yml]**
+* **[sets/yijiki.yml]**
 
 ---
 
-**How to create a custom set**
+### Tutorials:
+* **[How to create a custom set]**
+* **[How to add custom set data]**
+* **[How to add permanent potion effects to an armor set]**
 
-**How to add custom set data**
-
-**How to add permanent potion effects to an armor set**
+---
