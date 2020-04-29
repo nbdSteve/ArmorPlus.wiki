@@ -1,0 +1,188 @@
+### Default core configuration file.
+
+```yaml
+# Armor+ - Developed by nbdSteve, free for all! <3
+#
+loaded-sets:
+  - phantom
+  - yeti
+  - yijiki
+  - alchemist
+  - traveller
+  - ranger
+  - shift
+  - feather
+  - feast
+  - developer
+#
+armor-switch:
+  enabled: true
+  sound:
+    enabled: true
+    type: 'level_up'
+    volume: 1
+    pitch: 2
+  message:
+    enabled: false
+    text:
+      - '&7&l** &oARMOR PIECE SWITCHED &7&l**'
+#
+gui:
+  name: '&5&lArmor&d&l+'
+  type: none
+  size: 18
+  1:
+    slot: 0
+    action: phantom
+    name: '&c&lPhantom Set'
+    item: blaze_powder
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase phantom armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  2:
+    slot: 1
+    action: yeti
+    name: '&b&lYeti Set'
+    item: ice
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase yeti armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  3:
+    slot: 2
+    action: yijiki
+    name: '&f&lYijiki Set'
+    item: flint_and_steel
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase yijiki armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  4:
+    slot: 3
+    action: feather
+    name: '&e&lFeather Set'
+    item: feather
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase feather armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  5:
+    slot: 4
+    action: feast
+    name: '&a&lFeast Set'
+    item: cooked_beef
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase feast armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  6:
+    slot: 5
+    action: warp
+    name: '&3&lShift Set'
+    item: ender_pearl
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase shit armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  7:
+    slot: 6
+    action: ranger
+    name: '&2&lRanger Set'
+    item: bow
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase ranger armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  8:
+    slot: 7
+    action: alchemist
+    name: '&4&lAlchemist Set'
+    item: magma_cream
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase alchemist armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  9:
+    slot: 8
+    action: traveller
+    name: '&5&lTraveller Set'
+    item: map
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase traveller armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  10:
+    slot: 9
+    action: developer
+    name: '&6&lDeveloper Set'
+    item: skull_item
+    data: 3
+    owner: 9914cdba-4333-4da2-a316-70e1b39d8f46
+    lore:
+      - '&7'
+      - '&7&o((left-click to purchase developer armor.))'
+      - '&7'
+    enchantments:
+      - lure:1
+    item-flags:
+      - hide_enchants
+  11:
+    slot: 17
+    action: close
+    name: '&c&lExit'
+    item: barrier
+    data: 0
+    lore:
+      - '&7'
+      - '&7&o((left click to close this gui))'
+      - '&7'
+    enchantments:
+    item-flags:
+      - hide_attributes
+```
