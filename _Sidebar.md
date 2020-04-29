@@ -4,7 +4,7 @@
 ## **Setup**
 * **[Installation Guide](https://github.com/nbdSteve/ArmorPlus/wiki/Installation-Guide)**
 * **[Command Usage](https://github.com/nbdSteve/ArmorPlus/wiki/Command-Usage)**<br>
-  * [Wear Permission](https://github.com/nbdSteve/ArmorPlus/wiki/Wear-Permission)
+  * [Purchase Permission](https://github.com/nbdSteve/ArmorPlus/wiki/Purchase-Permission)
 * **[Configuration](https://github.com/nbdSteve/ArmorPlus/wiki/Configuration)**
 
 ## **Support**
