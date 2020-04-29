@@ -3,22 +3,21 @@ Armor+ configurable files that will alter how the plugin appears in-game to play
 ---
 
 ### Default configuration file list:
-* **[armor+.yml]**
-* **[permissions.yml]**
-* **[lang/debug.yml]**
-* **[lang/messages.yml]**
-* **[assests/blocked.yml]**
-* **[sets/alchemist.yml]**
-* **[sets/alchemist.yml]**
-* **[sets/developer.yml]**
-* **[sets/feast.yml]**
-* **[sets/feather.yml]**
-* **[sets/phantom.yml]**
-* **[sets/ranger.yml]**
-* **[sets/shift.yml]**
-* **[sets/traveller.yml]**
-* **[sets/yeti.yml]**
-* **[sets/yijiki.yml]**
+* **[armor+.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Config)**
+* **[permissions.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Permissions)**
+* **[lang/debug.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Land/Debug)**
+* **[lang/messages.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Land/Messages)**
+* **[assets/blocked.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Assets/Blocked)**
+* **[sets/alchemist.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Alchesmist)**
+* **[sets/developer.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Developer)**
+* **[sets/feast.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Feast)**
+* **[sets/feather.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Feather)**
+* **[sets/phantom.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Phantom)**
+* **[sets/ranger.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Ranger)**
+* **[sets/shift.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Shift)**
+* **[sets/traveller.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Traveller)**
+* **[sets/yeti.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Yeti)**
+* **[sets/yijiki.yml](https://github.com/nbdSteve/ArmorPlus/wiki/Sets/Yijiki)**
 
 ---
 
