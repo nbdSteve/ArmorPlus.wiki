@@ -1,4 +1,3 @@
-### Permament Potion Effects
 How to add Permament Potion Effect to armor set:
 
  1. Open your set file named for example: fairy.yml. It can be found in sets folder.
@@ -40,3 +39,5 @@ Code will look like this:
         duration: 999999
         level: 1
 ```
+
+---
